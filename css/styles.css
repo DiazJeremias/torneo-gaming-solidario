@@ -1,0 +1,381 @@
+body {
+  background-color: #111111;
+  color: #e9ecef;
+  font-family: 'Montserrat', sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  opacity: 1;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #343a40;
+  padding: 10px 40px;
+}
+
+.flex-container ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 25px;
+}
+
+.flex-container a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.flex-container a:hover {
+  color: #007bff;
+}
+
+.logo-nav {
+  height: 50px;
+}
+
+.flex-container ul li:nth-child(5) a {
+  background-color: #28a745;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.flex-container ul li:nth-child(5) a:hover {
+  background-color: #1e7a33;
+  color: #ffffff;
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero-logo {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.hero-content h2 {
+  font-size: 4rem;
+  margin-bottom: 10px;
+  letter-spacing: 3px;
+  color: #ffd700;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  z-index: 1;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; 
+
+  background-image: url("../multimedia/evento-en-curso.jpg");
+  background-size: cover;
+  background-position: center;
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../multimedia/evento-en-curso.jpg");
+}
+
+.section-base-dark,
+#reglas {
+  padding: 60px 20px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #3f464e;
+  position: relative;
+}
+
+.section-base-dark h2,
+#reglas h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+#nosotros p {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+#nosotros span {
+  color: #28a745; 
+  font-weight: bold;
+}
+
+#reglas {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+ url("../multimedia/fondo-violeta.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+#reglas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 800px;
+  text-align: left; 
+}
+
+#reglas ul li {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  line-height: 1.5;
+}
+
+#reglas ul li strong {
+  color: #007bff; 
+}
+
+.torneos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 20px; 
+    padding: 20px;
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #343a40; 
+    color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    height: 500px; 
+}
+
+.card-img-top {
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+    object-position: top; 
+}
+
+
+.card-body {
+    padding: 15px;
+    flex-grow: 1; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: center;
+}
+
+h5 {
+    color: #ffd700; 
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #ffd700; 
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    flex-grow: 1; 
+}
+
+.card-button:hover {
+    background-color: #218838;
+}
+
+#ranking {
+  background-color: #1a1a2e;
+}
+
+#ranking h2 {
+  font-size: 3rem; 
+  color: #007bff; 
+  margin-bottom: 20px;
+}
+
+#ranking p.text-white-50 {
+  color: #ced4da !important; 
+  font-size: 1.1rem;
+  margin-bottom: 40px !important; /
+}
+
+
+.table {
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.4
+  ); 
+  border-radius: 8px; 
+  overflow: hidden; 
+  border: 1px solid rgba(0, 123, 255, 0.3); 
+  margin-bottom: 2rem; 
+  }
+
+.table thead th {
+  color: #ffc107; 
+  background-color: rgba(0, 0, 0, 0.7); 
+  border-bottom: 2px solid #007bff; 
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1rem;
+  padding: 15px 10px; 
+}
+
+.table tbody tr {
+  color: #e9ecef; 
+}
+
+.table tbody tr td {
+    color: #FFFFFF; 
+}
+
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.08
+  ); 
+}
+.table-striped > tbody > tr:nth-of-type(even) > * {
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.08
+  ); 
+}
+
+.table-hover > tbody > tr:hover > * {
+  background-color: rgba(
+    0,
+    123,
+    255,
+    0.3
+  ); 
+  cursor: pointer; 
+}
+
+.table tbody tr td:first-child {
+  font-weight: bold;
+  color: #ffd700; 
+  font-size: 1.1rem;
+}
+
+.table tbody tr td:nth-child(4) {
+  font-weight: bold;
+  color: #28a745;
+}
+
+.table + .text-muted {
+  color: #b0b0b0 !important; 
+  text-align: center;
+  margin-top: 20px !important;
+}
+
+#testimonios {
+  background-color: #252a33; 
+}
+
+.testimonios-container {
+  display: flex;
+  gap: 30px;
+  padding-bottom: 20px;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+.testimonio-card {
+  flex: 0 0 350px;
+  min-width: 300px;
+  border: 1px solid rgba(0, 123, 255, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.item-big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.item-wide {
+  grid-column: span 2;
+}
+
+@media (max-width: 992px) {
+  .galeria-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .item-big {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .galeria-grid {
+    grid-template-columns: 1fr;
+  }
+  .item-big,
+  .item-wide {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
+
+.hidden {
+  display: none !important;
+}
+
+.saludo {
+     text-align: center;
+}

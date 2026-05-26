@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>GameHub Solidario: Quiero colaborar</title>
+     <link rel="icon" type="image/png" href="multimedia/logo-color.png">
+     <link rel="shortcut icon" href="multimedia/logo-color.png" type="image/x-icon">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+     <link rel="stylesheet" href="css/styles.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+     <header>
+          <nav class="flex-container">
+               <span class="flex-items">
+                    <a href="index.html"><img class="logo-nav" src="multimedia/logofinal2.svg"
+                              alt="Logo GameHub Solidario"></a>
+               </span>
+               <ul>
+                    <li class="flex-items"><a href="index.html#portada">Inicio</a></li>
+                    <li class="flex-items"><a href="index.html#torneos">Torneos</a></li>
+                    <li class="flex-items"><a href="index.html#ranking">Ranking</a></li>
+                    <li class="flex-items"><a href="index.html#galeria">Galería</a></li>
+                    <li class="flex-items"><a href="quierocolaborar.html">Quiero colaborar</a></li>
+                    <li class="flex-items"><a href="index.html#login">Login Admin</a></li>
+               </ul>
+          </nav>
+     </header>
+
+     <main class="container py-5">
+          <h2>Únete a Nuestra Causa</h2>
+          <p>Completa el siguiente formulario para indicarnos cómo deseas colaborar con GameHub Solidario.</p>
+
+          <form id="colaboracionForm">
+               <fieldset class="mb-4">
+                    <legend>Datos Personales</legend>
+                    <div class="row">
+                         <div class="col-md-6 mb-3">
+                              <label for="nombre" class="form-label">Nombre Completo:</label>
+                              <input type="text" id="nombre" class="form-control" required>
+                         </div>
+                         <div class="col-md-6 mb-3">
+                              <label for="email" class="form-label">Email:</label>
+                              <input type="email" id="email" class="form-control" required>
+                         </div>
+                    </div>
+               </fieldset>
+
+               <fieldset class="mb-4">
+                    <legend>Tipo de Colaboración</legend>
+                    <p>Selecciona la forma en que deseas ayudarnos:</p>
+                    <select id="tipoColaboracion" class="form-select" required>
+                         <option value="">-- Elige una opción --</option>
+                         <option value="dinero">Aporte de Dinero</option>
+                         <option value="trabajo">Trabajo (Voluntariado / Staff)</option>
+                         <option value="difusion">Difusión en Redes</option>
+                    </select>
+               </fieldset>
+
+               <div id="camposDinamicos">
+
+                    <div id="dineroFields" class="form-section hidden">
+                         <hr>
+                         <h4>Detalles del Aporte Económico</h4>
+                         <div class="row">
+                              <div class="col-md-4 mb-3">
+                                   <label for="monto" class="form-label">Monto a Donar:</label>
+                                   <input type="number" id="monto" class="form-control">
+                              </div>
+                              <div class="col-md-4 mb-3">
+                                   <label for="tipoAporte" class="form-label">Tipo de Aporte:</label>
+                                   <select id="tipoAporte" class="form-select">
+                                        <option>Único</option>
+                                        <option>Mensual</option>
+                                   </select>
+                              </div>
+                              <div class="col-md-4 mb-3">
+                                   <label for="pago" class="form-label">Medio de Pago:</label>
+                                   <select id="pago" class="form-select">
+                                        <option>Mercado Pago / PayPal</option>
+                                        <option>Transferencia Bancaria</option>
+                                   </select>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div id="trabajoFields" class="form-section hidden">
+                         <hr>
+                         <h4>Detalles del Voluntariado / Staff</h4>
+                         <div class="row">
+                              <div class="col-md-3 mb-3">
+                                   <label for="rol" class="form-label">Rol:</label>
+                                   <input type="text" id="rol" class="form-control"
+                                        placeholder="Ej: Streamer, Community Manager, Árbitro">
+                              </div>
+                              <div class="col-md-3 mb-3">
+                                   <label for="disponibilidad" class="form-label">Disponibilidad:</label>
+                                   <input type="text" id="disponibilidad" class="form-control"
+                                        placeholder="Ej: Fines de semana, 4hs/semana">
+                              </div>
+                              <div class="col-md-3 mb-3">
+                                   <label for="zona" class="form-label">Zona (opcional):</label>
+                                   <input type="text" id="zona" class="form-control">
+                              </div>
+                              <div class="col-md-3 mb-3">
+                                   <label for="juegoPreferido" class="form-label">Plataforma/Juego
+                                        Preferido:</label>
+                                   <input type="text" id="juegoPreferido" class="form-control">
+                              </div>
+                         </div>
+                    </div>
+
+                    <div id="difusionFields" class="form-section hidden">
+                         <hr>
+                         <h4>Detalles de la Difusión</h4>
+                         <div class="row">
+                              <div class="col-md-4 mb-3">
+                                   <label for="redes" class="form-label">Principales Redes (usuario):</label>
+                                   <input type="text" id="redes" class="form-control">
+                              </div>
+                              <div class="col-md-4 mb-3">
+                                   <label for="frecuencia" class="form-label">Frecuencia de
+                                        Publicación:</label>
+                                   <select id="frecuencia" class="form-select">
+                                        <option>Semanal</option>
+                                        <option>Mensual</option>
+                                        <option>Ocasional</option>
+                                   </select>
+                              </div>
+                         </div>
+                    </div>
+
+               </div>
+
+               <button type="submit" class="btn btn-primary mt-4 w-100">Enviar Formulario de
+                    Colaboración</button>
+          </form>
+
+          <p class="mt-4"><a href="index.html" class="btn btn-secondary">← Volver al Home</a></p>
+     </main>
+     <footer>
+          <p>© 2025 - GameHub Solidario | Sitio creado por Jeremias Diaz</p>
+     </footer>
+     <script src="colaboracion.js"></script>
+</body>
+
+</html>
